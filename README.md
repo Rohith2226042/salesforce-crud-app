@@ -1,16 +1,154 @@
-# React + Vite
+\# Salesforce CRUD Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A full-stack web application that performs Create, Read, Update, and Delete (CRUD) operations on Salesforce standard objects through the Salesforce REST API.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+\## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+
+This application allows users to authenticate with Salesforce using OAuth 2.0 and manage Salesforce records through a custom web interface without using the native Salesforce UI.
+
+
+
+The application supports these Salesforce standard objects:
+
+
+
+\- Account
+
+\- Opportunity
+
+\- Lead
+
+\- Contact
+
+\- Case
+
+
+
+\## Features
+
+
+
+\- Salesforce OAuth 2.0 authentication
+
+\- Login through Salesforce
+
+\- Central dropdown for selecting Salesforce objects
+
+\- Dynamic display of Salesforce object fields
+
+\- View Salesforce records
+
+\- Create new records
+
+\- Update existing records
+
+\- Delete records
+
+\- Pagination with 20 records per request
+
+\- Infinite-scroll style loading of additional records
+
+\- Error and success messages
+
+\- Responsive React user interface
+
+
+
+\## Technology Stack
+
+
+
+\### Backend
+
+
+
+\- Java
+
+\- Spring Boot
+
+\- Spring Web
+
+\- Salesforce REST API
+
+\- OAuth 2.0
+
+\- Maven
+
+
+
+\### Frontend
+
+
+
+\- React
+
+\- Vite
+
+\- JavaScript
+
+\- CSS
+
+
+
+\## Salesforce Objects
+
+
+
+The application works with:
+
+
+
+1\. Account
+
+2\. Opportunity
+
+3\. Lead
+
+4\. Contact
+
+5\. Case
+
+
+
+\## Architecture
+
+
+
+The backend follows a layered Spring Boot architecture:
+
+
+
+```text
+
+React Frontend
+
+&#x20;     |
+
+&#x20;     v
+
+REST Controllers
+
+&#x20;     |
+
+&#x20;     v
+
+Service Layer
+
+&#x20;     |
+
+&#x20;     v
+
+Salesforce REST API
+
+&#x20;     |
+
+&#x20;     v
+
+Salesforce
+
